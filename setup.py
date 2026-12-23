@@ -54,7 +54,6 @@ setup(
         "jarvis.analysis.thermodynamics": ["unary.json", "unary_qe_tb.json"],
         "jarvis.io.wannier": ["default_semicore.json"],
         "jarvis.analysis.diffraction": ["atomic_scattering_params.json"],
-        "jarvis": ["LICENSE.rst"],
     },
     extras_require={
         # "ai": [
@@ -73,7 +72,7 @@ setup(
     description=(
         "jarvis-tools: an open-source software package for data-driven atomistic materials design. https://jarvis.nist.gov/"
     ),
-    license="MIT",
+    license="Apache-2.0",
     url="https://github.com/atomgptlab/jarvis-tools",
     packages=find_packages(),
     # long_description=open(os.path.join(os.path.dirname(__file__), "README.rst")).read(),
@@ -83,6 +82,7 @@ setup(
         "Intended Audience :: Science/Research",
         "Operating System :: OS Independent",
         "Topic :: Scientific/Engineering",
+        "License :: OSI Approved :: Apache Software License",
     ],
     # scripts=glob.glob(os.path.join(JARVIS_DIR,  "*"))
 )
